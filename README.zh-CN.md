@@ -9,9 +9,7 @@
 ## 下载与安装
 
 ```sh
-curl -fLO https://github.com/ohos-python/ohos-uv/releases/download/v0.13.9-6/uv-0.13.9-6-aarch64-unknown-linux-ohos.tar.gz
-# 中国大陆用户可使用 AtomGit 镜像加速下载：
-# curl -fLO https://atomgit.com/ohos-python/ohos-uv/releases/download/v0.13.9-6/uv-0.13.9-6-aarch64-unknown-linux-ohos.tar.gz
+curl -fLO https://github.com/ohos-python/ohos-uv/releases/download/v0.13.9-7/uv-0.13.9-6-aarch64-unknown-linux-ohos.tar.gz
 
 tar -zxf uv-*.tar.gz -C "$HOME"
 export PATH="$HOME/uv:$PATH"
@@ -20,15 +18,11 @@ uv --version
 
 ## 安装 Python
 
-默认从 [ohos-python](https://github.com/ohos-python/ohos-python) 的 GitHub Releases 下载 CPython 解释器，无需任何配置：
+默认优先尝试 `https://ohos-python.com/dist/`，失败后自动回退 GitHub Releases，无需手动配置镜像：
 
 ```sh
 uv python install 3.15
 uv python list
-
-# 中国大陆用户可使用 AtomGit 镜像加速下载：
-# export UV_PYTHON_INSTALL_MIRROR=https://atomgit.com/ohos-python/ohos-python/releases/download
-# uv python install 3.15
 ```
 
 CPython 3.14 和 3.15 也提供 free-threaded 构建：

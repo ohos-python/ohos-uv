@@ -95,7 +95,7 @@ fi
 log "inject ohos download metadata"
 # Embed the ohos-python catalog so `uv python install` works without
 # UV_PYTHON_DOWNLOADS_JSON_URL. Canonical GitHub URLs are required for
-# CPYTHON_DOWNLOADS_URL_PREFIX and optional AtomGit mirror rewriting.
+# CPYTHON_DOWNLOADS_URL_PREFIX and CDN mirror rewriting.
 curl -fL --retry 3 \
     https://github.com/ohos-python/ohos-python/releases/latest/download/python-downloads.json \
     > "$SRC/crates/uv-python-managed/download-metadata.json"
